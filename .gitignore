@@ -7,3 +7,8 @@ out
 # env files (secrets) - restored after malware removed the rule
 !.env.example
 config.bat
+
+# local env files (secrets)
+.env
+.env.*
+!.env.example
